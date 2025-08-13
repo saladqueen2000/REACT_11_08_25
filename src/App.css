@@ -1,0 +1,179 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+
+* {
+  color: black;
+  padding: 0px;
+  /* border: none; */
+}
+
+@import url("https://fonts.googleapis.com/css2?family=Montserrat&display=swap");
+header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.search-bar {
+  display: flex;
+  align-items: center; 
+  align-self: center;
+  gap: 10px; 
+  margin: 20px; 
+}
+
+.search-bar label {
+  font-weight: bold; 
+  color: #333; 
+  font-size: 16px;
+}
+
+input[type="text"] {
+  padding: 10px 15px; 
+  border: 1px solid #ccc; 
+  border-radius: 5px; 
+  width: 500px; 
+  outline: none; 
+  transition: border-color 0.3s; 
+}
+
+input[type="text"]:focus {
+  border-color: #007bff; 
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.5); 
+}
+
+.items-container {
+  gap: 25px;
+  width: 80%;
+  margin-top: 3rem;
+  margin-left: 15%;
+  margin-right: 15%;
+}
+
+.items-container button {
+  border-radius: 12px;
+  border-color: black;
+  border-width: 2px;
+  width: 100%;
+  height: 58px;
+  font-family: "Montserrat", sans-serif;
+  cursor: pointer;
+}
+
+.item-list {
+  display: grid;
+  grid-template-columns: 25% 25% 25% 25%;
+  padding-left: 200px;
+  padding-right: 200px;
+  justify-content: center; 
+  align-content: center; 
+  gap: 10px;
+ 
+}
+
+.item {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  font-family: "Montserrat", sans-serif;
+  padding: 20px;
+  border-style: solid;
+  border-width: 1px;
+  border-color: rgb(191, 197, 197);
+  border-radius: 12px;
+}
+
+.item button{
+  border: 1px solid black;
+  width: 100%;
+  height: 30px;
+  border-radius: 12px;
+}
+
+.item button:hover{
+  background-color: #a1a5ac;
+  cursor: pointer;
+}
+
+.image-container {
+  max-width: 300px;
+  height: 300px;
+}
+
+.image-container img {
+  width: 100%;
+  height: 100%;
+  margin: 0 auto;
+  display: block; 
+}
+
+.detail-image {
+  width: 100%;
+  max-width: 400px;  
+  height: 300px;      
+  overflow: hidden;
+  margin-top: 20px;
+}
+
+.detail-image img {
+  width: 100%;
+  height: 100%;       
+  object-fit: contain; 
+  display: block;
+}
+
+.detail-container {
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: row;
+  margin: 100px;
+  padding: 50px;
+  max-width: 50%;
+  border: 1px solid black;
+  border-radius: 12px;
+  gap: 30px;
+}
+
+.detail-info {
+  margin: 20px 50px 50px 50px;
+}
+
+.outer-detail-container{
+  background-color: rgba(0, 0, 0, 0.884);
+  display: flex;
+  justify-content: center;
+}
